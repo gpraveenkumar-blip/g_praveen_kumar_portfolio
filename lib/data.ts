@@ -22,7 +22,7 @@ export const profile = {
   email: "gpraveenkumargudeballur@gmail.com",
   phone: "+91 8247359678",
   photo: "/my photo.png", // replace with your headshot, square, ≥600x600
-  resumePdf: "/G PRAVEEN KUMAR __AI-ML RESUME.pdf", // replace with your resume file
+  resumePdf: "/G_PRAVEEN_KUMAR_AI_Engineer.pdf", // replace with your resume file
   languages: [
     { name: "English", level: "Professional" },
     { name: "Telugu", level: "Professional" },
