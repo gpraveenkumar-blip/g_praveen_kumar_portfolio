@@ -10,14 +10,14 @@
 
 export const profile = {
   name: "G PRAVEEN KUMAR",
-  titles: ["AI Engineer", "AI/ML Engineer", "Applied AI Engineer", "Agentic AI Engineer", "Generative AI Engineer", "GenAI Engineer", "LLM Engineer", "AI Automation Engineer", "ML Engineer", "Computer Vision Engineer", "AI Product Engineer", "Full-Stack AI Engineer", "Data Scientist"],
+  titles: ["AI Engineer", "AI/ML Engineer", "Applied AI Engineer", "Agentic AI Engineer", "Generative AI Engineer", "GenAI Engineer", "LLM Engineer", "AI Automation Engineer", "ML Engineer", "Computer Vision Engineer", "AI Product Engineer", "Data Scientist"],
   tagline:
-    "I build production AI/ML systems — grounded RAG copilots, LangGraph agents and computer-vision models — from data pipeline to deployed application.",
+    "I build production backend AI systems — grounded RAG services, LangGraph agents and computer-vision models — from data pipeline to deployed, tested API.",
   valueProposition:
-    "I bridge the gap between research and production with AI systems that are accurate, evaluated and cost-aware — a 21-adapter LLM platform with automatic fallback, a 7-tool agent with guardrails and human approval, and an SVM face model at 95.5% accuracy.",
+    "I bridge the gap between research and production on the backend: a 21-adapter LLM platform with automatic fallback and 182 tests, a 7-tool LangGraph agent with guardrails and human approval, and an SVM face model at 95.5% accuracy.",
   location: "Hyderabad, India",
   availability: "Open to full-time roles · Available from immediate notice",
-  preferredRoles: ["AI Engineer", "AI/ML Engineer", "Applied AI Engineer", "Agentic AI Engineer", "Generative AI Engineer", "GenAI Engineer", "LLM Engineer", "AI Automation Engineer", "ML Engineer", "Computer Vision Engineer", "AI Product Engineer", "Full-Stack AI Engineer", "Data Scientist"],
+  preferredRoles: ["AI Engineer", "AI/ML Engineer", "Applied AI Engineer", "Agentic AI Engineer", "Generative AI Engineer", "GenAI Engineer", "LLM Engineer", "AI Automation Engineer", "ML Engineer", "Computer Vision Engineer", "AI Product Engineer", "Data Scientist"],
   preferredLocations: ["Hyderabad", "Bengaluru", "Remote"],
   email: "gpraveenkumargudeballur@gmail.com",
   phone: "+91 8247359678",
@@ -28,7 +28,7 @@ export const profile = {
     { name: "Telugu", level: "Professional" },
     { name: "Hindi", level: "Native" }
   ],
-  interests: ["Artificial Intelligence", "Machine Learning", "Deep Learning", "Computer Vision", "Data Science", "Prompt Engineering", "AI Agents", "LangGraph", "RAG", "Hybrid Search", "LLM", "GenAI", "NLP", "MLOps", "Web"],
+  interests: ["Artificial Intelligence", "Machine Learning", "Deep Learning", "Computer Vision", "Data Science", "Prompt Engineering", "AI Agents", "LangGraph", "RAG", "Hybrid Search", "LLM", "GenAI", "NLP", "MLOps"],
   social: {
     linkedin: "https://www.linkedin.com/in/g-praveen-kumar-421834307/",
     github: "https://github.com/gpraveenkumar-blip",
@@ -41,9 +41,9 @@ export const profile = {
 
 export const about = {
   summary:
-    "AI/ML Engineer specializing in Generative AI, RAG, agentic systems, computer vision and full-stack AI development, with hands-on experience building and deploying AI applications from prototype to production. I focus on the practical side of AI — data quality, retrieval quality, model evaluation, API integration, cost control, deployment and automation — while turning real-world problems into reliable, user-focused AI products.",
+    "AI/ML Engineer specializing in Generative AI, RAG, agentic systems, computer vision and backend AI development, with hands-on experience building and deploying AI applications from prototype to production. I focus on the practical side of AI — data quality, retrieval quality, model evaluation, API integration, cost control, deployment and automation — while turning real-world problems into reliable, production AI services.",
   objective:
-    "Seeking an AI/ML Engineer, Agentic AI or Applied AI role where I can build and own AI systems end-to-end — from problem framing, data preparation and model development to retrieval design, evaluation, deployment and production-ready applications.",
+    "Seeking an AI/ML Engineer, Agentic AI or Applied AI role where I can own the backend of AI systems end-to-end — data preparation and model development, retrieval design, evaluation, API layer, deployment and production reliability.",
   currentStatus: "B.Tech CSE graduate (2026) · building agentic AI, RAG and AI automation systems",
   passion:
     "I'm drawn to the gap between a model that works in a notebook and one that works at 2am under real traffic — that gap is most of the actual engineering.",
@@ -79,34 +79,35 @@ export type SkillCategory = {
 
 export const skills: SkillCategory[] = [
   {
-    category: "Programming",
+    category: "Programming & Core",
     skills: [
       { name: "Python", level: 95 },
       { name: "SQL", level: 85 },
       { name: "OOP", level: 88 },
-      { name: "Data Structures", level: 85 }
+      { name: "Data Structures", level: 85 },
+      { name: "Git", level: 92 }
     ]
   },
 
   {
-    category: "Machine Learning",
+    category: "Machine Learning & Data",
     skills: [
       { name: "Scikit-learn", level: 90 },
       { name: "Model Evaluation", level: 90 },
       { name: "SVM", level: 88 },
-      { name: "Feature Engineering", level: 88 },
-      { name: "XGBoost", level: 82 }
+      { name: "Pandas", level: 92 },
+      { name: "NumPy", level: 90 }
     ]
   },
 
   {
-    category: "Deep Learning",
+    category: "Deep Learning & Computer Vision",
     skills: [
-      { name: "PyTorch", level: 88 },
-      { name: "TensorFlow", level: 85 },
-      { name: "CNN", level: 92 },
-      { name: "RNN/LSTM", level: 78 },
-      { name: "Transformers", level: 85 }
+      { name: "Deep Learning", level: 88 },
+      { name: "Computer Vision", level: 90 },
+      { name: "OpenCV", level: 92 },
+      { name: "dlib Face Descriptors", level: 88 },
+      { name: "Resemblyzer (Voice Embeddings)", level: 82 }
     ]
   },
 
@@ -116,10 +117,18 @@ export const skills: SkillCategory[] = [
       { name: "LLMs", level: 90 },
       { name: "Prompt Engineering", level: 90 },
       { name: "RAG", level: 88 },
+      { name: "NLP", level: 85 }
+    ]
+  },
+
+  {
+    category: "Agentic AI",
+    skills: [
       { name: "LangGraph", level: 85 },
       { name: "AI Agents", level: 85 },
       { name: "Tool Calling", level: 82 },
-      { name: "Guardrails & Human-in-the-Loop", level: 80 }
+      { name: "Guardrails", level: 80 },
+      { name: "Human-in-the-Loop", level: 80 }
     ]
   },
 
@@ -128,100 +137,30 @@ export const skills: SkillCategory[] = [
     skills: [
       { name: "FAISS", level: 85 },
       { name: "Hybrid Search (BM25, RRF)", level: 82 },
-      { name: "Vector Databases", level: 82 },
-      { name: "Embeddings & Vector Search", level: 82 },
+      { name: "Vector Databases", level: 80 },
       { name: "Precision@K / Recall@K / MRR", level: 80 }
     ]
   },
 
   {
-    category: "NLP",
-    skills: [
-      { name: "Text Processing", level: 85 },
-      { name: "Job Description / Skill-Gap Analysis", level: 85 },
-      { name: "Resume & Document Generation", level: 88 }
-    ]
-  },
-
-  {
-    category: "Computer Vision",
-    skills: [
-      { name: "OpenCV", level: 92 },
-      { name: "Image Classification", level: 90 },
-      { name: "Object Detection", level: 88 },
-      { name: "YOLO", level: 88 },
-      { name: "dlib Face Recognition", level: 88 },
-      { name: "MediaPipe", level: 82 }
-    ]
-  },
-
-  {
-    category: "Data Science",
-    skills: [
-      { name: "Pandas", level: 92 },
-      { name: "NumPy", level: 92 },
-      { name: "Data Preprocessing", level: 90 },
-      { name: "Matplotlib", level: 85 },
-      { name: "Seaborn", level: 82 }
-    ]
-  },
-
-  {
-    category: "Databases",
-    skills: [
-      { name: "PostgreSQL", level: 85 },
-      { name: "Supabase", level: 85 },
-      { name: "MySQL", level: 82 },
-      { name: "MongoDB", level: 78 }
-    ]
-  },
-
-  {
-    category: "AI & Backend",
+    category: "Backend, APIs & Data Stores",
     skills: [
       { name: "FastAPI", level: 88 },
       { name: "REST APIs", level: 88 },
-      { name: "AI API Integration", level: 90 },
-      { name: "Streamlit", level: 88 },
+      { name: "LLM Integration", level: 90 },
       { name: "Pydantic", level: 85 },
-      { name: "Flask", level: 82 },
-      { name: "Model Deployment", level: 82 }
+      { name: "PostgreSQL", level: 85 },
+      { name: "Supabase", level: 85 },
+      { name: "Workflow Automation", level: 85 }
     ]
   },
 
   {
-    category: "Full-Stack Development",
+    category: "Testing, DevOps & Deployment",
     skills: [
-      { name: "React.js", level: 85 },
-      { name: "Next.js", level: 82 },
-      { name: "HTML/CSS", level: 88 },
-      { name: "Tailwind CSS", level: 82 },
-      { name: "Node.js", level: 80 },
-      { name: "JavaScript", level: 82 },
-      { name: "TypeScript", level: 78 }
-    ]
-  },
-
-  {
-    category: "MLOps & Deployment",
-    skills: [
-      { name: "Git", level: 92 },
-      { name: "GitHub", level: 92 },
       { name: "pytest", level: 88 },
       { name: "Docker", level: 85 },
-      { name: "CI/CD", level: 80 },
-      { name: "GitHub Actions", level: 78 },
-      { name: "MLflow", level: 70 }
-    ]
-  },
-
-  {
-    category: "Cloud & Platforms",
-    skills: [
-      { name: "Vercel", level: 88 },
-      { name: "Netlify", level: 85 },
-      { name: "Render", level: 82 },
-      { name: "AWS", level: 75 }
+      { name: "CI/CD", level: 80 }
     ]
   }
 ];
@@ -591,7 +530,7 @@ export const whyHireMe = [
   { title: "Strong problem-solving", description: "I break ambiguous problems into testable ML hypotheses fast." },
   { title: "Fast learner", description: "Comfortable picking up new frameworks and domains under time pressure." },
   { title: "AI/ML specialization", description: "Deep focus on RAG, agentic systems and computer vision." },
-  { title: "Team player", description: "Used to working closely with product, design, and backend engineers." },
+  { title: "Team player", description: "Used to working closely with product and platform engineers." },
   { title: "Good communication", description: "I explain model tradeoffs in terms non-ML stakeholders can act on." },
   { title: "Project experience", description: "Four end-to-end AI projects, from data collection to deployment." },
   { title: "Ships with proof", description: "182 tests, a 16-case eval harness and measured accuracy — not just demos." }
@@ -620,8 +559,8 @@ export const skillsMatrix = [
   { label: "Computer Vision", rating: 5 },
   { label: "Python", rating: 5 },
   { label: "SQL", rating: 4 },
-  { label: "Full-Stack Development", rating: 4 },
-  { label: "Model Deployment & MLOps", rating: 4 },
+  { label: "Backend APIs (FastAPI)", rating: 5 },
+  { label: "Testing & Deployment", rating: 4 },
   { label: "Communication", rating: 4 }
 ];
 
@@ -629,7 +568,7 @@ export const careerTimeline = [
   { year: "2020", title: "Started Class XI with MPC", description: "First problem-solve of Maths, first broken build." },
   { year: "2022", title: "Began B.Tech in CSE", description: "Picked AI/ML as a specialization from day one." },
   { year: "2023", title: "Deep dive into the AI world with ChatGPT Pro", description: "exploring artificial intelligence beyond basic buzzwords to understand how computers process data, recognize patterns, and mimic human thought." },
-  { year: "2024", title: "Shipped AI-powered real-time projects", description: "Built and deployed full-stack AI-powered projects end-to-end." },
+  { year: "2024", title: "Shipped AI-powered real-time projects", description: "Built and deployed AI-powered projects end-to-end, API included." },
   { year: "2025", title: "AI/ML Internship — Edunet Foundation (AICTE) & IBM SkillsBuild", description: "Completed the 6-week AICTE internship and built the GetHired capstone with 21 LLM adapters." },
   { year: "2026", title: "Graduated B.Tech CSE — seeking a full-time AI/ML Engineer role", description: "Shipped SnapClass (95.5% face accuracy) and Nexora AI (grounded RAG copilot). You are here." }
 ];
@@ -644,7 +583,7 @@ export const chatbotFaq: { question: string; keywords: string[]; answer: string 
     question: "What are your strongest skills?",
     keywords: ["skill", "strength", "good at", "expert"],
     answer:
-      "My strongest areas are Generative AI and RAG (LLMs, prompt engineering, FAISS and BM25 hybrid retrieval, LangGraph agents with tool calling and guardrails), applied machine learning and computer vision, and Python with FastAPI — supported by Docker, pytest, PostgreSQL and deployment experience."
+      "On the backend: Python and FastAPI services, REST APIs, LLM integration and workflow automation, with RAG built on FAISS and BM25 hybrid retrieval and agentic flows in LangGraph with tool calling and guardrails — plus scikit-learn, computer vision, PostgreSQL, Docker, CI/CD and pytest (182 tests on GetHired)."
   },
   {
     question: "Can I see your resume?",
@@ -656,7 +595,7 @@ export const chatbotFaq: { question: string; keywords: string[]; answer: string 
     question: "What projects have you built?",
     keywords: ["project", "built", "work", "portfolio"],
     answer:
-      "Four end-to-end AI projects: Nexora AI, a grounded RAG copilot with a 7-tool LangGraph agent and a 16-case evaluation harness; SnapClass, a dual-biometric attendance system with a 95.5%-accuracy SVM face model; GetHired, an LLM career platform with 21 provider adapters and 182 tests; and an AI real-time gym coach built on MediaPipe pose estimation. The Projects section has the details and tech stacks."
+      "Four end-to-end AI projects: Nexora AI, a grounded RAG copilot with a 7-tool LangGraph agent and a 16-case evaluation harness; SnapClass, a dual-biometric attendance system with a 95.5%-accuracy SVM face model; GetHired, an LLM career platform with 21 provider adapters and 182 tests; and an AI real-time gym coach on MediaPipe pose estimation. The Projects section has the details and tech stacks."
   },
   {
     question: "How can I contact you?",
